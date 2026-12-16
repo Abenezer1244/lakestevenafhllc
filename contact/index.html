@@ -32,7 +32,7 @@
   "telephone": "+12063833109",
   "faxNumber": "+14252129755",
   "email": "shibeshezinash@yahoo.com",
-  "description": "A premium adult family home in Lake Stevens, WA offering personalized 24/7 senior care in a warm, intimate setting. Maximum 4 residents.",
+  "description": "A licensed adult family home in Lake Stevens, WA, with caregivers awake 24/7 and room for at most 4 residents.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "11921 24th PL NE",
@@ -317,9 +317,22 @@ body { font-family: var(--font-body); font-weight: 300; font-size: 17px; line-he
 .nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .btn-primary:active, .btn-ghost:active, .btn-moss:active { transform: translateY(1px); }
 button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
+
+/* LEGAL LINKS + SKIP LINK */
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.5rem; padding: 0 0 1.75rem; font-size: 13px; }
+.footer-legal a { color: rgba(237,232,224,0.85); text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 32px; }
+.footer-legal a:hover { color: var(--gold); }
+.skip-link { position: absolute; left: 1rem; top: -100px; z-index: 1000; background: var(--gold); color: var(--navy); padding: 0.75rem 1.25rem; font-weight: 500; font-size: 15px; }
+.skip-link:focus { top: 1rem; }
+
+.field-note { font-size: 14px; line-height: 1.5; margin: -0.25rem 0 0; }
+.field-consent { display: flex; gap: 0.75rem; align-items: flex-start; font-size: 14px; line-height: 1.55; cursor: pointer; }
+.contact-form .field-consent input { width: 20px; height: 20px; min-height: 0; margin: 2px 0 0; padding: 0; flex: none; accent-color: var(--gold); }
+.field-consent a { text-decoration: underline; text-underline-offset: 2px; color: inherit; }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <nav class="site-nav" aria-label="Main navigation" id="site-nav">
   <div class="nav-inner">
@@ -355,7 +368,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
   </div>
 </div>
 
-<section class="page-hero" aria-label="Contact us">
+<section id="main" tabindex="-1" class="page-hero" aria-label="Contact us">
   <img fetchpriority="high" class="page-hero-img" src="/images/gallery/g17.webp" srcset="/images/gallery/g17-480.webp 480w, /images/gallery/g17-800.webp 800w, /images/gallery/g17-1200.webp 1200w, /images/gallery/g17.webp 1600w" sizes="100vw" width="1400" height="789" alt="" aria-hidden="true">
   <div class="container page-hero-content">
     <p class="sc-label page-hero-eyebrow">Lake Stevens, WA &nbsp;·&nbsp; Get in Touch</p>
@@ -429,7 +442,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
           <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" aria-hidden="true">
           <div class="contact-form-row">
             <label class="field"><span class="field-label">First name</span><input type="text" name="first-name" autocomplete="given-name" required></label>
-            <label class="field"><span class="field-label">Last name</span><input type="text" name="last-name" autocomplete="family-name" required></label>
+            <label class="field"><span class="field-label">Last name <span class="field-optional">(optional)</span></span><input type="text" name="last-name" autocomplete="family-name"></label>
           </div>
           <label class="field"><span class="field-label">Email</span><input type="email" name="email" autocomplete="email" required></label>
           <label class="field"><span class="field-label">Phone <span class="field-optional">(optional)</span></span><input type="tel" name="phone" autocomplete="tel"></label>
@@ -442,10 +455,12 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
             <option value="availability">Check Availability</option>
             <option value="cost">Understand Costs</option>
           </select></label>
-          <label class="field"><span class="field-label">Message <span class="field-optional">(optional)</span></span><textarea name="message" placeholder="Tell us about your loved one and their needs. The more we know, the more helpful we can be."></textarea></label>
-          <button type="submit" class="btn-primary" id="contact-submit" style="width:100%;text-align:center;">Send Message</button>
+          <label class="field"><span class="field-label">Message <span class="field-optional">(optional)</span></span><textarea name="message" placeholder="For example: we’d like to visit next week, or we have a question about availability."></textarea></label>
+          <p class="field-note" style="color:var(--slate);">Please don’t include medical details in this form. We’ll talk about your loved one’s care needs by phone or in person.</p>
+        <label class="field-consent" style="color:var(--slate);"><input type="checkbox" name="consent" value="Agreed to Privacy Policy and Consumer Health Data Privacy Policy" required><span>I agree that Lake Stevens AFH LLC may use what I send, including any health or care needs I mention, only to reply to my inquiry. It is delivered through Web3Forms and our email provider. I can withdraw consent at any time by calling or emailing. See the <a href="/privacy-policy">Privacy Policy</a> and <a href="/consumer-health-data-privacy-policy">Consumer Health Data Privacy Policy</a>.</span></label>
+        <button type="submit" class="btn-primary" id="contact-submit" style="width:100%;text-align:center;">Send Message</button>
           <p class="form-status" id="form-status" aria-live="polite"></p>
-          <p class="contact-privacy">We respond within one business day. Your information is never shared with third parties.</p>
+          <p class="contact-privacy">We respond within one business day. We never sell your information.</p>
         </form>
       </div>
 
@@ -498,7 +513,10 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
 <section aria-label="Map and directions" style="background:var(--parchment);padding:0 0 5rem;">
   <div class="container">
     <div style="border:1px solid rgba(27,42,74,0.12);">
-      <iframe src="https://www.google.com/maps?q=11921+24th+Pl+NE,+Lake+Stevens,+WA+98258&output=embed" width="100%" height="380" style="border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map to Lake Stevens AFH, 11921 24th Pl NE, Lake Stevens, WA 98258"></iframe>
+      <div id="map-slot" style="height:380px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;text-align:center;padding:2rem;background:var(--hearthstone);">
+        <p style="max-width:440px;color:var(--slate);font-size:15px;line-height:1.6;">The map is provided by Google Maps. It loads only if you choose to show it, and Google may then set cookies. See our <a href="/cookie-policy" style="color:var(--navy);text-decoration:underline;">Cookie Policy</a>.</p>
+        <button type="button" class="btn-primary" id="show-map">Show map</button>
+      </div>
     </div>
     <p style="margin-top:1.25rem;text-align:center;">
       <a href="https://www.google.com/maps/dir/?api=1&destination=11921+24th+Pl+NE,+Lake+Stevens,+WA+98258" target="_blank" rel="noopener noreferrer" style="font-size:13px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-deep);display:inline-flex;align-items:center;min-height:44px;">Get Directions to Our Home →</a>
@@ -543,8 +561,15 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
     </div>
     <div class="footer-bottom">
       <p class="footer-signature">A home built with care, for the people you love.</p>
-      <p class="footer-copy">© 2026 Lake Stevens AFH</p>
+      <p class="footer-copy">© 2026 Lake Stevens AFH LLC · WA DSHS Adult Family Home License No. 759247</p>
     </div>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/consumer-health-data-privacy-policy">Consumer Health Data Privacy Policy</a>
+      <a href="/terms">Terms of Use</a>
+      <a href="/cookie-policy">Cookie Policy</a>
+      <a href="/refund-and-cancellation-policy">Refund &amp; Cancellation Policy</a>
+    </nav>
   </div>
 </footer>
 
@@ -605,6 +630,9 @@ if (contactForm) {
     }
   });
 }
+
+const showMap=document.getElementById("show-map");
+if(showMap){showMap.addEventListener("click",function(){const s=document.getElementById("map-slot");const i=document.createElement("iframe");i.src="https://www.google.com/maps?q=11921+24th+Pl+NE,+Lake+Stevens,+WA+98258&output=embed";i.width="100%";i.height="380";i.style.cssText="border:0;display:block;";i.title="Map to Lake Stevens AFH LLC at 11921 24th PL NE, Lake Stevens, WA";i.referrerPolicy="no-referrer-when-downgrade";s.replaceWith(i);i.focus();});}
 
 document.querySelectorAll('.faq-question').forEach(btn => {
   btn.addEventListener('click', () => {

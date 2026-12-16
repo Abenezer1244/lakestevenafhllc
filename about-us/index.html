@@ -10,8 +10,8 @@
 <meta name="geo.placename" content="Lake Stevens">
 <link rel="canonical" href="https://lakestevensafh.com/about-us">
 <meta property="og:type" content="website">
-<meta property="og:title" content="About Us | Lake Stevens AFH | Premium Adult Family Home">
-<meta property="og:description" content="Our story, care philosophy, and the team behind the most intimate senior care home in Lake Stevens.">
+<meta property="og:title" content="About Us | Lake Stevens AFH | Adult Family Home in Lake Stevens, WA">
+<meta property="og:description" content="Our story, care philosophy, and the team behind our 4-resident adult family home in Lake Stevens, WA.">
 <meta property="og:image" content="https://lakestevensafh.com/images/home-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -19,7 +19,7 @@
 <meta property="og:site_name" content="Lake Stevens AFH">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="About Us | Lake Stevens AFH">
-<meta name="twitter:description" content="Our story, care philosophy, and the team behind the most intimate senior care home in Lake Stevens.">
+<meta name="twitter:description" content="Our story, care philosophy, and the team behind our 4-resident adult family home in Lake Stevens, WA.">
 <meta name="twitter:image" content="https://lakestevensafh.com/images/home-og.jpg">
 <script type="application/ld+json">
 {
@@ -32,7 +32,7 @@
   "telephone": "+12063833109",
   "faxNumber": "+14252129755",
   "email": "shibeshezinash@yahoo.com",
-  "description": "A premium adult family home in Lake Stevens, WA offering personalized 24/7 senior care in a warm, intimate setting. Maximum 4 residents.",
+  "description": "A licensed adult family home in Lake Stevens, WA, with caregivers awake 24/7 and room for at most 4 residents.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "11921 24th PL NE",
@@ -626,9 +626,17 @@ body {
 .nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .btn-primary:active, .btn-ghost:active, .btn-moss:active { transform: translateY(1px); }
 button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
+
+/* LEGAL LINKS + SKIP LINK */
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.5rem; padding: 0 0 1.75rem; font-size: 13px; }
+.footer-legal a { color: rgba(237,232,224,0.85); text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 32px; }
+.footer-legal a:hover { color: var(--gold); }
+.skip-link { position: absolute; left: 1rem; top: -100px; z-index: 1000; background: var(--gold); color: var(--navy); padding: 0.75rem 1.25rem; font-weight: 500; font-size: 15px; }
+.skip-link:focus { top: 1rem; }
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- NAV -->
 <nav class="site-nav" aria-label="Main navigation" id="site-nav">
@@ -673,7 +681,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
 </div>
 
 <!-- PAGE HERO -->
-<section class="page-hero" aria-label="About us">
+<section id="main" tabindex="-1" class="page-hero" aria-label="About us">
   <img fetchpriority="high" class="page-hero-img"
     src="/images/about-hero.webp" srcset="/images/about-hero-480.webp 480w, /images/about-hero-800.webp 800w, /images/about-hero-1200.webp 1200w, /images/about-hero-1600.webp 1600w, /images/about-hero.webp 2400w" sizes="100vw"
     width="1600" height="901"
@@ -695,7 +703,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
         <img
           src="/images/four-residents.webp"
           srcset="/images/four-residents-480.webp 480w, /images/four-residents.webp 960w" sizes="(min-width: 900px) 50vw, 100vw"width="480" height="270"
-          alt="Caregiver supporting a resident with patience and care in our Lake Stevens home"
+          alt="Caregiver helping an older man in a wheelchair"
           loading="lazy">
       </div>
       <div class="about-story-text">
@@ -747,7 +755,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
       </li>
       <li class="philosophy-card">
         <h3>Licensed &amp; accountable</h3>
-        <p>We are a licensed adult family home in Washington State, and the state inspects us regularly. Our record is clean, and you’re welcome to ask about it.</p>
+        <p>We are a licensed adult family home in Washington State, and the state inspects us. You can ask us for our most recent DSHS inspection report.</p>
       </li>
     </ul>
   </div>
@@ -778,7 +786,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
         <p class="sc-label" style="display:block;margin-bottom:1rem;">Owner &amp; Primary Caregiver</p>
         <h3 class="team-bio-name">Zinash Shibeshe</h3>
         <p class="team-bio-body">Lake Stevens AFH is owner-operated. Zinash runs the home and is its primary caregiver. The person responsible for your loved one’s care plan is the same person who opens the door on your tour.</p>
-        <p class="team-bio-body">She picks the caregivers who work with her, and they stay. With four residents at most, there’s no pool of rotating staff, so your loved one sees the same people every day.</p>
+        <p class="team-bio-body">She hires the caregivers who work with her. With four residents at most, there’s no large pool of rotating staff, so your loved one sees a small, familiar team.</p>
         <div class="team-standards">
           <p class="team-standards-title">Held to Washington’s standards</p>
           <p>As a DSHS-licensed adult family home (License No. 759247), our caregiving team meets Washington State’s requirements for residential care, including:</p>
@@ -844,8 +852,15 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
     </div>
     <div class="footer-bottom">
       <p class="footer-signature">A home built with care, for the people you love.</p>
-      <p class="footer-copy">© 2026 Lake Stevens AFH</p>
+      <p class="footer-copy">© 2026 Lake Stevens AFH LLC · WA DSHS Adult Family Home License No. 759247</p>
     </div>
+    <nav class="footer-legal" aria-label="Legal">
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/consumer-health-data-privacy-policy">Consumer Health Data Privacy Policy</a>
+      <a href="/terms">Terms of Use</a>
+      <a href="/cookie-policy">Cookie Policy</a>
+      <a href="/refund-and-cancellation-policy">Refund &amp; Cancellation Policy</a>
+    </nav>
   </div>
 </footer>
 
