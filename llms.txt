@@ -17,6 +17,8 @@ Lake Stevens AFH LLC is a licensed residential care home operating in a private 
 - [Home](https://lakestevensafh.com/): Overview, resident capacity, care philosophy, and service area
 - [About Us](https://lakestevensafh.com/about-us): Founding story, care philosophy, owner and caregiver background
 - [Services](https://lakestevensafh.com/services): Dementia care, daily assistance, medication assistance, meals
+- [Dementia Care](https://lakestevensafh.com/dementia-care): Who provides care, nights, the house, what to tell us, and fit
+- [Paying for Care](https://lakestevensafh.com/paying-for-care): Private pay, long-term care insurance, Medicaid, and written disclosures
 - [Gallery](https://lakestevensafh.com/gallery): Photos of the home, including the living room, kitchen, bedrooms, bathrooms, and garden
 - [Contact](https://lakestevensafh.com/contact): Phone, address, map, FAQ (what is an AFH, cost and payment, visiting, availability)
 
