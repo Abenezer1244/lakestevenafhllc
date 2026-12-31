@@ -32,7 +32,7 @@ Do **not** pick "Nursing home" (implies skilled nursing, which an AFH is not) or
 Lake Stevens AFH LLC is a state-licensed adult family home in Lake Stevens, WA (DSHS license #759247), caring for no more than 4 residents in a real house rather than a facility. Caregivers are awake and on site 24 hours a day, 7 days a week. We provide dementia and memory care, help with bathing, dressing, grooming and mobility, medication management, and home-cooked meals. The home has accessible bathrooms with a roll-in shower, a garden and a covered patio. Owner Zinash Shibeshe is the home's primary caregiver. We welcome families from Lake Stevens, Everett, Marysville, Snohomish, Monroe and across Snohomish County. Call to schedule a private tour.
 ```
 
-Opening date: the year the license was issued (2025); use the exact month if you have it.
+Opening date: the year the home opened (2026); use the exact month if you have it.
 
 ## 4. Services (Edit services → Add custom service)
 
