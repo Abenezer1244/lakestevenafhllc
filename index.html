@@ -495,6 +495,15 @@ body {
   padding: 6rem 0;
   background: var(--hearthstone);
 }
+.amenities { background: var(--hearthstone); padding: 5.5rem 0; }
+.amenities-grid { list-style: none; display: grid; grid-template-columns: 1fr; gap: 2.5rem 1.5rem; }
+@media (min-width: 560px) { .amenities-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) { .amenities-grid { grid-template-columns: repeat(4, 1fr); } }
+.amenities-grid img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; margin-bottom: 1.25rem; }
+.amenities-grid h3 { font-family: var(--font-display); font-style: italic; font-weight: 300; font-size: 25px; line-height: 1.2; color: var(--navy); margin-bottom: 0.5rem; }
+.amenities-grid p { font-size: 16px; line-height: 1.65; color: var(--slate); }
+.amenities-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 2rem; color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+
 .services-header {
   margin-bottom: 3.5rem;
 }
@@ -1217,8 +1226,8 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
         <div class="stat-label">Residents maximum</div>
       </div>
       <div>
-        <div class="stat-num">2026</div>
-        <div class="stat-label">Established</div>
+        <div class="stat-num">Medicaid</div>
+        <div class="stat-label">Accepted for those who qualify</div>
       </div>
       <div>
         <div class="stat-num">1:4</div>
@@ -1242,7 +1251,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
       </li>
       <li class="who-card">
         <h3>Loved ones with memory challenges</h3>
-        <p>People with dementia or Alzheimer’s do better somewhere calm and predictable. With 4 residents, they see the same faces each day, keep the same routine, and never face a crowd.</p>
+        <p>People with dementia or Alzheimer’s do better somewhere calm and predictable. In a house this small, they see the same faces each day, keep the same routine, and never face a crowd.</p>
       </li>
       <li class="who-card">
         <h3>Families who want to stop worrying</h3>
@@ -1274,7 +1283,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
           &ldquo;Our caregivers should know each resident the way family would.&rdquo;
         </blockquote>
         <p class="story-body">
-          Lake Stevens AFH LLC is a family house with room for four residents. That is small enough for every caregiver to know your loved one’s name, daily schedule, and what they like.
+          Lake Stevens AFH LLC is a family house, small enough for every caregiver to know your loved one’s name, daily schedule, and what they like.
         </p>
         <p class="story-body">
           Residents share a furnished living room, eat home-cooked meals at the dining table, and sleep in their own furnished bedrooms. Families can call or visit whenever they like.
@@ -1290,7 +1299,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
   <div class="container">
     <div class="services-header">
       <h2 class="services-h2">What we help with</h2>
-      <p class="services-sub">Daily care for four residents, from the same small team.</p>
+      <p class="services-sub">Daily care from the same small team.</p>
     </div>
     <div class="services-grid">
       <a class="service-card" href="/dementia-care">
@@ -1301,7 +1310,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
           loading="lazy">
         <div class="service-card-overlay">
           <h3>Dementia Care <span class="service-card-arrow" aria-hidden="true">&rarr;</span></h3>
-          <p>Patient support for memory loss, in a calm house with set routines.</p>
+          <p>Support for people living with memory loss, in a calm house with set routines.</p>
         </div>
       </a>
       <a class="service-card" href="/services#daily">
@@ -1338,6 +1347,39 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
         </div>
       </a>
     </div>
+  </div>
+</section>
+
+<!-- ==== HOME AND AMENITIES ==== -->
+<section class="amenities" id="our-home" aria-label="Our home and amenities">
+  <div class="container">
+    <div class="services-header">
+      <h2 class="services-h2">Our home and amenities</h2>
+      <p class="services-sub">What you’ll see on a walk through the house.</p>
+    </div>
+    <ul class="amenities-grid" role="list">
+      <li>
+        <img src="/images/gallery/g04.webp" srcset="/images/gallery/g04-480.webp 480w, /images/gallery/g04-800.webp 800w, /images/gallery/g04-1200.webp 1200w, /images/gallery/g04.webp 1600w" sizes="(min-width: 900px) 25vw, (min-width: 560px) 50vw, 100vw" width="1400" height="787" alt="Private bedroom with double bed and garden view" loading="lazy">
+        <h3>Private bedrooms</h3>
+        <p>Every resident has a furnished bedroom of their own. Some have a recliner and a view of the Japanese maple.</p>
+      </li>
+      <li>
+        <img src="/images/gallery/g22.webp" srcset="/images/gallery/g22-480.webp 480w, /images/gallery/g22-800.webp 800w, /images/gallery/g22-1200.webp 1200w, /images/gallery/g22.webp 1600w" sizes="(min-width: 900px) 25vw, (min-width: 560px) 50vw, 100vw" width="1400" height="787" alt="Roll-in tile shower with handheld fixture and grab bars" loading="lazy">
+        <h3>Accessible bathrooms</h3>
+        <p>Grab bars, a walk-in shower, and a roll-in tile shower with a handheld fixture.</p>
+      </li>
+      <li>
+        <img src="/images/gallery/g01.webp" srcset="/images/gallery/g01-480.webp 480w, /images/gallery/g01-800.webp 800w, /images/gallery/g01-1200.webp 1200w, /images/gallery/g01.webp 1600w" sizes="(min-width: 900px) 25vw, (min-width: 560px) 50vw, 100vw" width="1400" height="787" alt="Main living room with leather sofas and French doors to the deck" loading="lazy">
+        <h3>Living and dining</h3>
+        <p>Sofas in the living room, French doors to the deck, and one dining table where everyone eats.</p>
+      </li>
+      <li>
+        <img src="/images/gallery/g31.webp" srcset="/images/gallery/g31-480.webp 480w, /images/gallery/g31-800.webp 800w, /images/gallery/g31-1200.webp 1200w, /images/gallery/g31.webp 1600w" sizes="(min-width: 900px) 25vw, (min-width: 560px) 50vw, 100vw" width="1400" height="787" alt="Covered outdoor patio with dining table and chairs" loading="lazy">
+        <h3>Outdoors</h3>
+        <p>A covered patio with a table and chairs, a garden gazebo, and a back yard with a lawn.</p>
+      </li>
+    </ul>
+    <a href="/gallery" class="amenities-link">See all the photos</a>
   </div>
 </section>
 
@@ -1383,7 +1425,7 @@ button:disabled, button[aria-busy="true"] { cursor: not-allowed; opacity: 0.6; }
   <div class="container">
     <div class="testimonials-header">
       <h2 class="testimonials-h2">Be among the first<br>to share your experience</h2>
-      <p class="testimonials-sub" style="margin-top:0.75rem;max-width:500px;margin-left:auto;margin-right:auto;">We opened in 2026, so we don’t have many reviews yet. If your family has been with us, an honest review helps other families decide.</p>
+      <p class="testimonials-sub" style="margin-top:0.75rem;max-width:500px;margin-left:auto;margin-right:auto;">If your family has been with us, an honest review helps other families decide.</p>
     </div>
     <div style="display:flex;flex-direction:column;align-items:center;gap:1.5rem;padding:0 0 1rem;">
       <a
