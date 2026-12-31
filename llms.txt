@@ -2,7 +2,7 @@
 
 > A state-licensed Adult Family Home (AFH) in Lake Stevens, Washington, providing 24/7 personalized senior care for a maximum of 4 residents. Serving Lake Stevens, Everett, Marysville, Snohomish, Machias, Monroe, Arlington, Bothell, and Snohomish County, WA.
 
-Lake Stevens AFH LLC is a licensed residential care home operating in a private house rather than an institutional facility. Licensed and regulated by the Washington State Department of Social and Health Services (DSHS), Adult Family Home License No. 759247. Owner and primary caregiver: Zinash Shibeshe. Established 2026. Address: 11921 24th PL NE, Lake Stevens, WA 98258. Phone: (206) 383-3109.
+Lake Stevens AFH LLC is a licensed residential care home in a private house. Licensed and regulated by the Washington State Department of Social and Health Services (DSHS), Adult Family Home License No. 759247. Owner and primary caregiver: Zinash Shibeshe. Address: 11921 24th PL NE, Lake Stevens, WA 98258. Phone: (206) 383-3109.
 
 ## Key Facts
 - Type: Adult Family Home (AFH), a licensed residential care home distinct from assisted living facilities and nursing homes
@@ -15,7 +15,7 @@ Lake Stevens AFH LLC is a licensed residential care home operating in a private 
 
 ## Pages
 - [Home](https://lakestevensafh.com/): Overview, resident capacity, care philosophy, and service area
-- [About Us](https://lakestevensafh.com/about-us): Founding story, care philosophy, owner and caregiver background
+- [About Us](https://lakestevensafh.com/about-us): Our story, how we care for residents, owner and caregiver background
 - [Services](https://lakestevensafh.com/services): Dementia care, daily assistance, medication assistance, meals
 - [Dementia Care](https://lakestevensafh.com/dementia-care): Who provides care, nights, the house, what to tell us, and fit
 - [Paying for Care](https://lakestevensafh.com/paying-for-care): Private pay, long-term care insurance, Medicaid, and written disclosures
